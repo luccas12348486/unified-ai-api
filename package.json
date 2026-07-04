@@ -1,0 +1,14 @@
+{
+  "name": "unified-ai-api",
+  "version": "1.0.0",
+  "description": "Unified AI API - Access GPT-4, Claude, Gemini, and more via a single endpoint",
+  "main": "server.py",
+  "scripts": {
+    "start": "python3 server.py",
+    "test": "curl -X POST http://localhost:1338/v1/chat -H 'Authorization: Bearer demo-key' -H 'Content-Type: application/json' -d '{\"model\": \"gpt-4o-mini\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello!\"}]}'"
+  },
+  "dependencies": {
+    "g4f": ">=0.3.0"
+  },
+  "private": true
+}
