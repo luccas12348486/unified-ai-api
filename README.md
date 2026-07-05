@@ -108,3 +108,14 @@ Open an issue, or email: **doublecluccas@gmail.com**
 ---
 
 *Built with g4f, Stealth Layer, and ❤️ from Johannesburg*
+
+
+## 💰 Support This Project
+
+This project provides free access to a unified AI API. If you find it valuable:
+
+- **Sponsor on GitHub**: https://github.com/sponsors/luccas12348486
+- **Self-host** for your own use
+- **Contact** for commercial licensing
+
+Built by luccas12348486
